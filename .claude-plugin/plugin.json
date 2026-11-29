@@ -1,0 +1,18 @@
+{
+  "name": "menopause-belly-meds-starter",
+  "displayName": "Menopause Belly & Weight-Loss Meds - Free Starter",
+  "version": "1.0.0",
+  "description": "A clear, evidence-based introduction for women in perimenopause and menopause in Canada and the United States to the belly changes many women notice: why fat moves to the middle, the two kinds of belly fat, why the scale is not the whole story, how to measure your waist and what the numbers mean, how to judge any belly-fat or weight-loss claim, and the warning signs that need a doctor. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/menopause-belly-meds-starter",
+  "supportUrl": "https://github.com/Kev-Dani/menopause-belly-meds-starter/issues",
+  "keywords": [
+    "menopause",
+    "menopause belly",
+    "weight loss",
+    "perimenopause",
+    "women's health"
+  ]
+}
